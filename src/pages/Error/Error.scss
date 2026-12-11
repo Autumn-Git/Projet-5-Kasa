@@ -1,4 +1,7 @@
-.error-container {
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.error {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -7,51 +10,49 @@
   padding: 40px 0;
   text-align: center;
   margin: 0 auto;
-}
 
-.error-title {
-  font-family: var(--main-font);
-  font-size: 288px;
-  margin: 0;
-  color: var(--primary-color);
-  line-height: 1;
-}
-
-.error-container p {
-  font-family: var(--main-font);
-  font-size: 36px;
-  color: var(--primary-color);
-  margin: 1rem 0 2rem 0;
-}
-
-.error-link {
-  font-family: var(--main-font);
-  color: var(--secondary-color);
-  font-weight: 500;
-  font-size: 18px;
-  transition: all 0.2s ease;
-}
-
-.error-link:hover {
-  text-decoration: none;
-  color: var(--primary-color);
-  transform: translateY(-2px);
-}
-
-
-@media (max-width: 768px) {
-  .error-container {
+  @include mobile {
     gap: 113px;
   }
-  .error-title {
-    font-size: 96px;
+
+  &-title {
+    font-family: $main-font;
+    font-size: 288px;
+    margin: 0;
+    color: $color-primary;
+    line-height: 1;
+
+    @include mobile {
+      font-size: 96px;
+    }
   }
 
-  .error-container p {
+  &-message {
+    font-family: $main-font;
+    font-size: 36px;
+    color: $color-primary;
+    margin: 1rem 0 2rem 0;
+
+    @include mobile {
+      font-size: 18px;
+    }
+  }
+
+  &-link {
+    font-family: $main-font;
+    color: $color-secondary;
+    font-weight: 500;
     font-size: 18px;
-  }
+    transition: all 0.2s ease;
 
-  .error-link {
-    font-size: 14px;
+    @include mobile {
+      font-size: 14px;
+    }
+
+    &:hover {
+      text-decoration: none;
+      color: $color-primary;
+      transform: translateY(-2px);
+    }
   }
 }
