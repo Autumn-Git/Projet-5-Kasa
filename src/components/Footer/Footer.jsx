@@ -1,4 +1,4 @@
-import './Footer.css'
+import './Footer.scss'
 import logo from '../../assets/Logo/logo_footer.png'
 
 function Footer() {

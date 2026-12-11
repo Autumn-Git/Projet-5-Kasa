@@ -1,4 +1,4 @@
-import './Header.css'
+import './Header.scss'
 import logo from '../../assets/Logo/logo.png'
 import logoMobile from '../../assets/Logo/logoMobile.png'
 import { NavLink } from 'react-router'
