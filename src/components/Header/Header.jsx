@@ -1,15 +1,24 @@
-import { Link } from 'react-router'
-import 'Header.css'
+import './Header.css'
+import logo from '../../assets/Logo/logo.png'
+import logoMobile from '../../assets/Logo/logoMobile.png'
+import { NavLink } from 'react-router'
 
 function Header() {
   return (
     <header className="header">
       <div className="header-content">
 
-        <img src="/path/to/logo.png" alt="Kasa Logo" className="header-logo" />
+        <picture>
+          <source
+            media="(max-width: 768px)"
+            srcSet={logoMobile}
+          />
+          <img src={logo} alt="Kasa Logo" className="header-logo" />
+        </picture>
+
         <nav className="nav">
-          <Link to="/" className="nav-link">Acceuil</Link>
-          <Link to="/about" className="nav-link">À propos</Link>
+          <NavLink to="/" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>Accueil</NavLink>
+          <NavLink to="/about" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>À propos</NavLink>
         </nav>
 
       </div>

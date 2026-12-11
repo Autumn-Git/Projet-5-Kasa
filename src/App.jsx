@@ -1,6 +1,6 @@
-import Header from './components/Header/Header'
-import Footer from './components/Footer/Footer'
-import Router from './components/Router/Router'
+import Header from './components/Header/Header.jsx'
+import Footer from './components/Footer/Footer.jsx'
+import Router from './components/Router/Router.jsx'
 
 function App() {
   return (

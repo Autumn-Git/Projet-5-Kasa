@@ -4,30 +4,29 @@
   align-items: center;
   justify-content: center;
   gap: 139px;
+  padding: 40px 0;
   text-align: center;
-  padding: 4rem 2rem;
-  max-width: 600px;
   margin: 0 auto;
 }
 
 .error-title {
+  font-family: var(--main-font);
   font-size: 288px;
   margin: 0;
   color: var(--primary-color);
-  font-weight: 700;
   line-height: 1;
 }
 
 .error-container p {
+  font-family: var(--main-font);
   font-size: 36px;
   color: var(--primary-color);
   margin: 1rem 0 2rem 0;
 }
 
 .error-link {
-  display: inline-block;
+  font-family: var(--main-font);
   color: var(--secondary-color);
-  border-radius: 8px;
   font-weight: 500;
   font-size: 18px;
   transition: all 0.2s ease;
