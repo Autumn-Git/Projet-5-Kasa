@@ -8,6 +8,7 @@ function Router() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/location/:id" element={<HousingProfile />} />
       <Route path="/about" element={<About />} />
       <Route path="*" element={<Error />} />
     </Routes>
