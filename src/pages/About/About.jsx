@@ -1,8 +1,15 @@
+import paysageMontagne from "../../assets/photoPaysage/paysage_montagne.png";
+import Banner from "../../components/Banner/Banner";
+import "./About.scss";
+
 function About() {
   return (
     <div className="about">
-      <h1>A Propos</h1>
-      <p>This is the About page of the application.</p>
+      <Banner
+        title=""
+        image={paysageMontagne}
+        shadow={false}
+      />
     </div>
   );
 }
