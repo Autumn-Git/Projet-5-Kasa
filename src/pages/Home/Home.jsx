@@ -1,4 +1,4 @@
-import paysageMerFalaise from "../../assets/photoPaysage/paysage_mer_falaise.png";
+import paysageMerFalaise from "../../assets/photoPaysage/paysageMerFalaise.png";
 import Banner from "../../components/Banner/Banner";
 import "./Home.scss";
 
@@ -6,7 +6,7 @@ import "./Home.scss";
 
 function Home() {
   return (
-    <main>
+    <main className="main">
       <Banner
         title="Chez vous, partout et ailleurs"
         image={paysageMerFalaise}

@@ -6,8 +6,8 @@ const Banner = ({ title, image, shadow = true }) => {
       className="banner"
       style={{
         backgroundImage: shadow
-          ? `linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(${image})`
-          : `url(${image})`,
+          ? `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(${image})`
+          : `linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(${image})`,
       }}
     >
       <h1 className="banner-title">{title}</h1>
