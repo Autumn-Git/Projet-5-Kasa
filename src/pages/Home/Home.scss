@@ -17,3 +17,22 @@
     padding: 0 20px;
   }
 }
+.cards {
+  max-width: 1240px;
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #f6f6f6;
+  border-radius: 25px;
+  gap: 50px;
+  padding: 56px 50px;
+
+  @include mobile {
+    gap: 22px;
+    padding: 22px 20px;
+    background-color: $color-background;
+  }
+
+  &-a{
+    cursor: pointer;
+  }
+}

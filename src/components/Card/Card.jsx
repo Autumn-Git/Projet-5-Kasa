@@ -1,25 +1,27 @@
 import "./Card.scss";
-import locationList from "../../data/locationList.json";
+import { Link } from 'react-router'
 
-const Card = () => {
+
+
+
+const Card = ({id, title, cover}) => {
   return (
-    <div className="cards">
-      {locationList.map((location) => (
-        <a className="cards-a">
-          <article className="card" key={location.id}>
+        <Link 
+        to={`/location/${id}`} 
+        className="cards-a" 
+        >
+          <article className="card">
             <img
               className="card-img"
-              src={location.cover}
-              alt={location.title}
+              src={cover}
+              alt={title}
             />
             <div className="card-content">
-              <h2 className="card-content-title">{location.title}</h2>
+              <h2 className="card-content-title">{title}</h2>
               <p className="card-content-text">location</p>
             </div>
           </article>
-        </a>
-      ))}
-    </div>
+          </Link>
   );
 };
 

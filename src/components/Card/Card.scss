@@ -2,32 +2,11 @@
 @use "../../styles/mixins" as *;
 
 
-.cards {
-  max-width: 1240px;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  background-color: #f6f6f6;
-  border-radius: 25px;
-  gap: 50px;
-  padding: 56px 50px;
 
-  @include mobile {
-    gap: 22px;
-    padding: 22px 20px;
-    background-color: $color-background;
-  }
-
-  &-a{
-    cursor: pointer;
-  }
-}
 .card {
   cursor: pointer;
   height: 340px;
   width: 340px;
-  background-size: cover;
-  background-position: center;
   background: linear-gradient(
     180deg,
     rgba(255, 255, 255, 0) 0%,
@@ -63,7 +42,6 @@
     &-title, &-text {
         font-size: 18px;
         font-weight: 700;
-    font-family: $main-font;
     margin: 5px;
     }
   }
