@@ -13,6 +13,7 @@
 
   @include mobile {
     gap: 113px;
+    padding: 20px;
   }
 
   &-title {
@@ -31,7 +32,7 @@
     font-family: $main-font;
     font-size: 36px;
     color: $color-primary;
-    margin: 1rem 0 2rem 0;
+    font-weight: 500;
 
     @include mobile {
       font-size: 18px;
