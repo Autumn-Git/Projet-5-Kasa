@@ -1,0 +1,58 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.slider {
+  width: 100%;
+  background: red;
+
+  &-images {
+    width: 100%;
+    height: 415px;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  &-show{
+    display: flex;
+  }
+
+  &.hide{
+    display: none;
+  }
+
+   &-img {
+     width: 100%;
+     height: auto;
+   }
+
+  &-button {
+    border: none;
+    background: none;
+    position: absolute;
+
+    &-previous {
+      position: absolute;
+      bottom: 200px;
+      left: 1140px;
+    }
+
+    &-next {
+      position: absolute;
+      bottom: 200px;
+      left: 30px;
+    }
+
+  }
+
+  &-compteur{
+    color: white;
+    font-size: 18px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 550px;
+    left: 700px;
+  }
+}

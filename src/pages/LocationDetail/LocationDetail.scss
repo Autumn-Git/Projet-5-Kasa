@@ -1,0 +1,19 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 0 100px;
+  max-width: 1240px;
+  margin: 0 auto;
+  align-items: center;
+
+  @include mobile {
+    max-width: 335px;
+    gap: 20px;
+    padding: 0 15px;
+  }
+}
