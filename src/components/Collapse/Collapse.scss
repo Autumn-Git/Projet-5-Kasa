@@ -6,8 +6,8 @@
   flex-direction: column;
   width: 100%;
   max-width: 1023px;
-    margin: 0 auto;
-
+  margin: 0 auto;
+  
   &-button {
     border-radius: 5px;
     background-color: #ff6060;
@@ -53,10 +53,6 @@
       opacity 0.3s ease,
       padding 0.3s ease;
 
-    @include mobile {
-      padding: 10px;
-      max-width: 335px;
-    }
 
     &.show {
       max-height: 500px;

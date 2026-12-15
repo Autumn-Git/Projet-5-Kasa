@@ -10,15 +10,15 @@
     align-items: center;
 
      @include mobile {
-    height: 111px;
-    max-width: 375px;
-    padding: 0 20px 45px 20px;
+    padding: 19px;
+    gap: 19px;
   }
 
   &-collapse{
     display: flex;
     flex-direction: column;
     gap: 30px;
+    width: 100%;
 
     @include mobile {
     gap:20px
