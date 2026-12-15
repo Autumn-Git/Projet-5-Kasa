@@ -5,7 +5,6 @@ import locationList from "../../data/locationList.json";
 
 import "./Home.scss";
 
-// import paysage_montagne from '../../assets/photoPaysage/paysage_montagne.png'
 
 function Home() {
   return (

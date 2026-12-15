@@ -14,4 +14,14 @@
     max-width: 375px;
     padding: 0 20px 45px 20px;
   }
+
+  &-collapse{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    @include mobile {
+    gap:20px
+  }
+  }
 }

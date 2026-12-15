@@ -1,0 +1,67 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.collapse {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1023px;
+    margin: 0 auto;
+
+  &-button {
+    border-radius: 5px;
+    background-color: #ff6060;
+    padding: 10px 20px 10px 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: $main-font;
+    border: none;
+
+    @include mobile {
+      font-size: 13px;
+      padding: 10px;
+    }
+
+    &-arrow {
+      height: 32px;
+      width: auto;
+      color: white;
+      transition: transform 0.3s ease;
+
+      @include mobile {
+        height: 9px;
+      }
+
+      &.active {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  &-content {
+    background-color: #f6f6f6;
+    color: black;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    transition:
+      max-height 0.3s ease,
+      opacity 0.3s ease,
+      padding 0.3s ease;
+
+    @include mobile {
+      padding: 10px;
+      max-width: 335px;
+    }
+
+    &.show {
+      max-height: 500px;
+      opacity: 1;
+      padding: 20px;
+    }
+  }
+}
