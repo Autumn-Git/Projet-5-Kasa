@@ -1,5 +1,5 @@
 import "./LocationDetail.scss";
-import SlideShow from "../../components/SlideShow/SlideShow";
+import SlideShow from "../../components/SlideShow/Slideshow";
 import locationList from "../../data/locationList.json";
 
 function LocationDetail() {
@@ -8,12 +8,10 @@ function LocationDetail() {
   return (
     <main className="main">
       <div>
-        <h1>Bienvenue sur les locations</h1>
-        <section className="slider">
+        <section className="slider-location-detail">
           <SlideShow
             key={location.id}
             pictures={location.pictures}
-            className="jsp"
           />
         </section>
       </div>

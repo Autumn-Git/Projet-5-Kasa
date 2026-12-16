@@ -3,49 +3,50 @@
 
 .slider {
   width: 100%;
-  background: red;
+  position: relative;
 
   &-images {
     width: 100%;
     height: 415px;
     border-radius: 25px;
     overflow: hidden;
-    position: relative;
   }
 
   &-show{
     display: flex;
+
+    &.hide{
+    display: none;
+    }
   }
 
-  &.hide{
-    display: none;
-  }
 
    &-img {
      width: 100%;
      height: auto;
    }
 
-  &-button {
+  &-button-previous {
     border: none;
     background: none;
     position: absolute;
-
-    &-previous {
-      position: absolute;
-      bottom: 200px;
-      left: 1140px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    right: 10px;
     }
 
-    &-next {
-      position: absolute;
-      bottom: 200px;
-      left: 30px;
+    &-button-next {
+    border: none;
+    background: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    left: 10px;
     }
 
-  }
-
-  &-compteur{
+      &-compteur{
     color: white;
     font-size: 18px;
     align-items: center;
@@ -55,4 +56,8 @@
     bottom: 550px;
     left: 700px;
   }
-}
+
+  }
+
+
+
