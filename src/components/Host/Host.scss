@@ -1,0 +1,36 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+
+.host{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+
+    &-name{
+        font-size: 18px;
+        color: $color-primary;
+        font-weight: 500;
+        font-family: $main-font;
+        margin: 0;
+        padding: 0;
+        text-align: right;
+
+
+        &-prenom{
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        &-nom{
+            margin-top: 0px;
+        }
+
+    }
+
+    &-picture{
+        border-radius: 50%;
+        width: 64px;
+        height: 64px;
+    }
+}

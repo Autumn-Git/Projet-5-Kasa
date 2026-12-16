@@ -1,0 +1,20 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+
+.tags{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+
+    &-only{
+        color: $color-background;
+        background-color: $color-primary;
+        padding: 5px 25px;
+        border-radius: 10px;
+        font-family: $main-font;
+        font-size: 14px;
+        font-weight: 700;
+        text-align: center;
+    }
+}
