@@ -5,11 +5,21 @@ import Collapse from "../../components/Collapse/Collapse";
 import Rating from "../../components/Rating/Rating";
 import Host from "../../components/Host/Host";
 import locationList from "../../data/locationList.json";
+import { useParams } from "react-router";
+import { Navigate } from "react-router"
+
 
 
 function LocationDetail() {
-  const location = locationList[0];
+    const { id } = useParams()
 
+  const location = locationList.find(
+    (location) => location.id === id 
+  )
+
+  if (!location) {
+  return <Navigate to="*" replace />
+}
   return (
     <main className="main">
 
@@ -34,6 +44,8 @@ function LocationDetail() {
                 </p>
             </strong>
         </section>
+
+    
 
         <div className="section-tags">
         <Tags 
@@ -73,9 +85,11 @@ function LocationDetail() {
         title="Équipements"
         content={location.equipments} 
         />
-      
+        
     </section> 
+
     </main>
+    
   );
 }
 
