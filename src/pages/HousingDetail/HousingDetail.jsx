@@ -1,5 +1,5 @@
 import "./HousingDetail.scss";
-import Slideshow from "../../components/SlideShow/Slideshow";
+import Slideshow from "../../components/Slideshow/Slideshow";
 import Tags from "../../components/Tags/Tags";
 import Collapse from "../../components/Collapse/Collapse";
 import Rating from "../../components/Rating/Rating";
@@ -16,16 +16,16 @@ function HousingDetail() {
     return <Navigate to="/error" replace />;
   }
   return (
-    <main className="main">
-      <section className="HousingDetail-slider">
+    <main className="housing-detail">
+      <section className="housing-detail-slider">
         <Slideshow key={housing.id} pictures={housing.pictures} />
       </section>
 
-      <div className="row">
-        <div className="left">
-          <section className="HousingDetail-header">
-            <h1 className="HousingDetail-header-title">{housing.title}</h1>
-            <p className="HousingDetail-header-text">
+      <div className="housing-detail-info">
+        <div className="housing-detail-left">
+          <section className="housing-detail-header">
+            <h1 className="housing-detail-header-title">{housing.title}</h1>
+            <p className="housing-detail-header-text">
               <strong>{housing.location}</strong>
             </p>
           </section>
@@ -35,7 +35,7 @@ function HousingDetail() {
           </div>
         </div>
 
-        <div className="right">
+        <div className="housing-detail-right">
           <div className="section-host">
             <Host host={housing.host} />
           </div>
@@ -46,7 +46,7 @@ function HousingDetail() {
         </div>
       </div>
 
-      <section className="row">
+      <section className="housing-detail-collapses">
         <Collapse title="Description" content={housing.description} />
 
         <Collapse title="Équipements" content={housing.equipments} />

@@ -19,7 +19,6 @@ function Slideshow({ title, pictures }) {
           </p>
         </div>
 
-        
         <div className="slider-button">
           <button
             onClick={() =>
@@ -30,7 +29,7 @@ function Slideshow({ title, pictures }) {
             className="slider-button-previous"
             aria-label="précédent"
           >
-            <img src={arrowLeft} />
+            <img src={arrowRight} />
           </button>
 
           <button
@@ -40,7 +39,7 @@ function Slideshow({ title, pictures }) {
             className="slider-button-next"
             aria-label="suivant"
           >
-            <img src={arrowRight}/>
+            <img src={arrowLeft} />
           </button>
         </div>
       </div>

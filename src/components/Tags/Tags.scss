@@ -1,27 +1,26 @@
 @use "../../styles/variables" as *;
 @use "../../styles/mixins" as *;
 
+.tags {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
 
-.tags{
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
+  &-only {
+    color: $color-background;
+    background-color: $color-primary;
+    padding: 5px 25px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
 
-    &-only{
-        color: $color-background;
-        background-color: $color-primary;
-        padding: 5px 25px;
-        border-radius: 10px;
-        font-size: 14px;
-        font-weight: 700;
-        text-align: center;
-
-        @include mobile{
-            font-size: 10px;
-            border-radius: 5px;
-        }
+    @include mobile {
+      font-size: 10px;
+      border-radius: 5px;
     }
-    &-li{
-        list-style: none;
-    }
+  }
+  &-li {
+    list-style: none;
+  }
 }

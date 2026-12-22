@@ -7,7 +7,7 @@
   width: 100%;
   max-width: 1023px;
   margin: 0 auto;
-  
+
   &-button {
     border-radius: 5px;
     background-color: $color-primary;
@@ -54,18 +54,15 @@
       opacity 0.3s ease,
       padding 0.3s ease;
 
-
-      @include mobile {
-        font-size: 13px;
-      }
-
+    @include mobile {
+      font-size: 13px;
+    }
 
     &.show {
       max-height: 500px;
       opacity: 1;
       padding: 20px;
-      background-color: #F6F6F6;
-
+      background-color: #f6f6f6;
 
       @include mobile {
         padding: 5px;

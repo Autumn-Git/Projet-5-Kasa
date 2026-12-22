@@ -1,6 +1,6 @@
-import Header from './components/Header/Header'
-import Footer from './components/Footer/Footer'
-import Router from './components/Router/Router'
+import Header from "./components/Header/Header";
+import Footer from "./components/Footer/Footer";
+import Router from "./components/Router/Router";
 
 function App() {
   return (
@@ -9,7 +9,7 @@ function App() {
       <Router />
       <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

@@ -1,5 +1,5 @@
-import './Footer.scss'
-import logo from '../../assets/Logo/logo_footer.png'
+import "./Footer.scss";
+import logo from "../../assets/Logo/logo_footer.png";
 
 function Footer() {
   return (
@@ -9,8 +9,7 @@ function Footer() {
         <p className="footer-text">© 2020 Kasa. All rights reserved</p>
       </div>
     </footer>
-  )
+  );
 }
 
-export default Footer
-
+export default Footer;

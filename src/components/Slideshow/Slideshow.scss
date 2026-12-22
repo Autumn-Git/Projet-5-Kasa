@@ -2,72 +2,96 @@
 @use "../../styles/mixins" as *;
 
 .slider {
-  width: 100%;
   position: relative;
+  width: 100%;
+  height: 415px;
+  border-radius: 25px;
+  overflow: hidden;
+
+  @include tablet {
+    height: 320px;
+  }
+
+  @include mobile {
+    height: 255px;
+    border-radius: 10px;
+  }
 
   &-images {
     width: 100%;
-    height: 415px;
-    border-radius: 25px;
-    overflow: hidden;
-
-    
-    @include mobile {
-        height: 0px;
-      }
+    height: 100%;
   }
 
-  &-show{
-    display: flex;
+  &-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
 
-    &.hide{
-    display: none;
+  &-show {
+    &.hide {
+      display: none;
     }
   }
 
+  &-button-previous,
+  &-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
 
-   &-img {
-     height: 80px;
+    img {
+      display: block;
+      height: 80px;
       width: auto;
 
-    @include mobile {
-       height: 32px;
+      @include tablet {
+        height: 50px;
       }
-   }
+
+      @include mobile {
+        height: 20px;
+      }
+    }
+  }
 
   &-button-previous {
-    border: none;
-    background: none;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    cursor: pointer;
-    right: 10px;
+    left: 20px;
+
+    @include mobile {
+      left: 6px;
     }
+  }
 
-    &-button-next {
-    border: none;
-    background: none;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    cursor: pointer;
-    left: 10px;
+  &-button-next {
+    right: 20px;
 
+    @include mobile {
+      right: 6px;
     }
+  }
 
-      &-compteur{
+  &-compteur {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
     color: $color-background;
     font-size: 18px;
-    align-items: center;
-    display: flex;
-    justify-content: center;
-    position: absolute;
-    bottom: 550px;
-    left: 700px;
+    font-weight: 500;
+
+    p {
+      margin: 0;
+    }
+
+    @include mobile {
+      display: none;
+    }
   }
-
-  }
-
-
-
+}

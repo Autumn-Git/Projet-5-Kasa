@@ -1,18 +1,17 @@
 @use "../../styles/variables" as *;
 @use "../../styles/mixins" as *;
 
+.rating {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
 
-.rating{
-    display: flex;
-    gap: 15px;
-    margin-top: 10px;
+  @include mobile {
+    gap: 10px;
+  }
 
-    @include mobile{
-        gap: 10px;
-    }
-
-    &-img{
-        height: 18px;
-        width: 18px;
-    }
+  &-img {
+    height: 18px;
+    width: 18px;
+  }
 }

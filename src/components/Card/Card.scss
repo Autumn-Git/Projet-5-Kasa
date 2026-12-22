@@ -1,12 +1,10 @@
 @use "../../styles/variables" as *;
 @use "../../styles/mixins" as *;
 
-
-
 .card {
   cursor: pointer;
   height: 340px;
-  width: 340px;
+  width: 100%;
   background: linear-gradient(
     180deg,
     rgba(255, 255, 255, 0) 0%,
@@ -19,9 +17,7 @@
 
   @include mobile {
     height: 255px;
-    width: 335px;
   }
-  
 
   &-img {
     width: 100%;
@@ -39,10 +35,10 @@
     left: 10px;
     gap: 5px;
 
-    &-title{
-        font-size: 18px;
-        font-weight: 700;
-    margin: 5px;
+    &-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 5px;
     }
   }
 }

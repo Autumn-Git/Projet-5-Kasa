@@ -1,44 +1,41 @@
 @use "../../styles/variables" as *;
 @use "../../styles/mixins" as *;
 
+.host {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
 
-.host{
-    display: flex;
-    flex-direction: row;
-    gap: 15px;
+  &-name {
+    font-size: 18px;
+    color: $color-primary;
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+    text-align: right;
 
-    &-name{
-        font-size: 18px;
-        color: $color-primary;
-        font-weight: 500;
-        margin: 0;
-        padding: 0;
-        text-align: right;
-
-        @include mobile{
-            font-size: 12px;
-        }
-
-
-        &-prenom{
-            margin-top: 5px;
-            margin-bottom: 5px;
-        }
-
-        &-nom{
-            margin-top: 0px;
-        }
-
+    @include mobile {
+      font-size: 12px;
     }
 
-    &-picture{
-        border-radius: 50%;
-        width: 64px;
-        height: 64px;
-
-        @include mobile{
-            width: 32px;
-            height: 32px;
-        }
+    &-prenom {
+      margin-top: 5px;
+      margin-bottom: 5px;
     }
+
+    &-nom {
+      margin-top: 0px;
+    }
+  }
+
+  &-picture {
+    border-radius: 50%;
+    width: 64px;
+    height: 64px;
+
+    @include mobile {
+      width: 32px;
+      height: 32px;
+    }
+  }
 }
