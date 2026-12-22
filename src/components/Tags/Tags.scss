@@ -12,9 +12,16 @@
         background-color: $color-primary;
         padding: 5px 25px;
         border-radius: 10px;
-        font-family: $main-font;
         font-size: 14px;
         font-weight: 700;
         text-align: center;
+
+        @include mobile{
+            font-size: 10px;
+            border-radius: 5px;
+        }
+    }
+    &-li{
+        list-style: none;
     }
 }

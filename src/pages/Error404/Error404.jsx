@@ -1,7 +1,7 @@
 import "./Error404.scss";
 import { Link } from "react-router";
 
-function Error() {
+function Error404() {
   return (
     <div className="error">
       <h1 className="error-title">404</h1>
@@ -15,4 +15,4 @@ function Error() {
   );
 }
 
-export default Error;
+export default Error404;

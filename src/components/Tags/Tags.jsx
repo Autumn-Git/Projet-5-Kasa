@@ -1,16 +1,13 @@
 import './Tags.scss'
 
-const Tags = ({tags}) => {
+function Tags ({tags}) {
   return (
           <div className="tags">
-            {tags.map((tag, index) => (
-                 <p className='tags-only'
-                 key={index}>
-                    {tag}
-                </p>
+            {tags.map((tag, id) => (
+                 <ul className='tags-only' key={id}>
+                    <li className='tags-li'>{tag}</li>
+                </ul>
             ))}
-            <strong>
-            </strong>
           </div>
   );
 };

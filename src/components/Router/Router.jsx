@@ -1,17 +1,17 @@
 import { Routes, Route } from 'react-router'
 import Home from '../../pages/Home/Home'
-import Error from '../../pages/Error/Error404'
+import Error404 from '../../pages/Error404/Error404'
 import About from '../../pages/About/About'
-import LocationDetail from '../../pages/LocationDetail/LocationDetail'
+import HousingDetail from '../../pages/HousingDetail/HousingDetail'
 
 
 function Router() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
-      <Route path="/location/:id" element={<LocationDetail />} />
+      <Route path="/housing/:id" element={<HousingDetail />} />
       <Route path="/about" element={<About />} />
-      <Route path="*" element={<Error />} />
+      <Route path="*" element={<Error404 />} />
     </Routes>
   )
 }

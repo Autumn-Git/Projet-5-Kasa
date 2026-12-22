@@ -19,15 +19,17 @@
   max-width: 1240px;
   display: flex;
   flex-wrap: wrap;
-  background-color: #f6f6f6;
+  background-color: #F6F6F6;
   border-radius: 25px;
   gap: 50px;
   padding: 56px 50px;
+  margin-bottom: 50px;
 
   @include mobile {
     gap: 22px;
-    padding: 22px 20px;
+    padding: 7px 20px 22px 20px;
     background-color: $color-background;
+    margin-bottom: 0;
   }
 
   &-a{

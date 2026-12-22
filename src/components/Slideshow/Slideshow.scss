@@ -10,6 +10,11 @@
     height: 415px;
     border-radius: 25px;
     overflow: hidden;
+
+    
+    @include mobile {
+        height: 0px;
+      }
   }
 
   &-show{
@@ -22,8 +27,12 @@
 
 
    &-img {
-     width: 100%;
-     height: auto;
+     height: 80px;
+      width: auto;
+
+    @include mobile {
+       height: 32px;
+      }
    }
 
   &-button-previous {
@@ -44,10 +53,11 @@
     transform: translateY(-50%);
     cursor: pointer;
     left: 10px;
+
     }
 
       &-compteur{
-    color: white;
+    color: $color-background;
     font-size: 18px;
     align-items: center;
     display: flex;

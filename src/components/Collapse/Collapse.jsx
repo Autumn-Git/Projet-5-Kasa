@@ -21,13 +21,14 @@ function Collapse({ title, content }) {
           className={
             isOpen ? "collapse-button-arrow active" : "collapse-button-arrow"
           }
+          alt="flèche pour montrer ou masquer le contenu"
         />
       </button>
       <div className={isOpen ? "collapse-content show" : "collapse-content"}>
         {Array.isArray(content) ? (
           <ul>
-            {content.map((equipment, index) => (
-              <li key={index}>{equipment}</li>
+            {content.map((equipment, id) => (
+              <li key={id}>{equipment}</li>
             ))}
           </ul>
         ) : (

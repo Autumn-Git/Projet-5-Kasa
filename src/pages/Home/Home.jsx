@@ -1,7 +1,7 @@
 import paysageMerFalaise from "../../assets/photoPaysage/paysageMerFalaise.png";
 import Banner from "../../components/Banner/Banner";
 import Card from "../../components/Card/Card";
-import locationList from "../../data/locationList.json";
+import housingList from "../../data/housingList.json";
 
 import "./Home.scss";
 
@@ -14,12 +14,12 @@ function Home() {
         image={paysageMerFalaise}
       />
     <section className="cards">
-      {locationList.map((location) => (
+      {housingList.map((housing) => (
         <Card 
-        key={location.id} 
-        id={location.id} 
-        title={location.title} 
-        cover={location.cover} 
+        key={housing.id} 
+        id={housing.id} 
+        title={housing.title} 
+        cover={housing.cover} 
         className="cards"/>
       ))}
     </section>

@@ -7,17 +7,16 @@
   align-items: center;
   justify-content: center;
   gap: 139px;
-  padding: 40px 0;
+  padding: 40px 0 139px 0px;
   text-align: center;
   margin: 0 auto;
 
   @include mobile {
     gap: 113px;
-    padding: 20px;
+    padding: 80px 0 113px 0;
   }
 
   &-title {
-    font-family: $main-font;
     font-size: 288px;
     margin: 0;
     color: $color-primary;
@@ -29,7 +28,6 @@
   }
 
   &-message {
-    font-family: $main-font;
     font-size: 36px;
     color: $color-primary;
     font-weight: 500;
@@ -40,7 +38,6 @@
   }
 
   &-link {
-    font-family: $main-font;
     color: $color-secondary;
     font-weight: 500;
     font-size: 18px;

@@ -12,8 +12,8 @@ function Rating ({rating}) {
             {Array.from({ length: 5 }).map((_, index) => (
                 <span key={index}>
                     {index < ratingNumber ? (
-                        <img src={starRed} alt='Etoile rouge'/> 
-                    ) : (<img src={starGrey} alt='Etoile gris'/>
+                        <img src={starRed} alt='Etoile rouge' className='rating-img'/> 
+                    ) : (<img src={starGrey} alt='Etoile gris' className='rating-img'/>
                     )}
                 </span>
             ))}

@@ -1,6 +1,6 @@
 import "./Banner.scss";
 
-const Banner = ({ title, image, shadow = true }) => {
+function Banner ({ title, image, shadow = true }) {
   return (
     <div
       className="banner"
@@ -16,3 +16,8 @@ const Banner = ({ title, image, shadow = true }) => {
 };
 
 export default Banner;
+
+
+// className={
+//             isOpen ? "collapse-button-arrow active" : "collapse-button-arrow"
+//           }

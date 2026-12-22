@@ -4,10 +4,10 @@ import { Link } from 'react-router'
 
 
 
-const Card = ({id, title, cover}) => {
+function Card ({id, title, cover}) {
   return (
         <Link 
-        to={`/location/${id}`} 
+        to={`/housing/${id}`} 
         className="cards-a" 
         >
           <article className="card">
@@ -18,7 +18,6 @@ const Card = ({id, title, cover}) => {
             />
             <div className="card-content">
               <h2 className="card-content-title">{title}</h2>
-              <p className="card-content-text">location</p>
             </div>
           </article>
           </Link>

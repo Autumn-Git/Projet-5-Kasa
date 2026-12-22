@@ -1,6 +1,6 @@
 import "./Host.scss";
 
-const Host = ({ host }) => {
+function Host ({ host }) {
     const [prenom, nom] = host.name.split(" ");
   return (
 
@@ -12,7 +12,7 @@ const Host = ({ host }) => {
       <img
         className="host-picture"
         src={host.picture}
-        alt={`Location de :  ${host.name}`}
+        alt={`Photo de la personne : ${host.name}`}
       />
     </div>
   );

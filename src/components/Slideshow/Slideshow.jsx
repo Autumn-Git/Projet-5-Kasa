@@ -3,7 +3,7 @@ import { useState } from "react";
 import arrowRight from "../../assets/arrowRight.png";
 import arrowLeft from "../../assets/arrowLeft.png";
 
-function SlideShow({ title, pictures }) {
+function Slideshow({ title, pictures }) {
   const [countPicture, setCountPicture] = useState(0);
 
   return (
@@ -30,7 +30,7 @@ function SlideShow({ title, pictures }) {
             className="slider-button-previous"
             aria-label="précédent"
           >
-            <img src={arrowLeft} alt="précédent" />
+            <img src={arrowLeft} />
           </button>
 
           <button
@@ -40,11 +40,11 @@ function SlideShow({ title, pictures }) {
             className="slider-button-next"
             aria-label="suivant"
           >
-            <img src={arrowRight} alt="suivant" />
+            <img src={arrowRight}/>
           </button>
         </div>
       </div>
     </div>
   );
 }
-export default SlideShow;
+export default Slideshow;
