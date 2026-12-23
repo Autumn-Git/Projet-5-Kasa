@@ -12,6 +12,7 @@ function Home() {
         title="Chez vous, partout et ailleurs"
         image={paysageMerFalaise}
       />
+      
       <section className="cards">
         {housingList.map((housing) => (
           <Card

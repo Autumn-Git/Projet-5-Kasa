@@ -27,18 +27,13 @@
   }
 
   &-content {
-    display: flex;
-    flex-direction: column;
-    color: $color-background;
-    position: absolute;
     bottom: 10px;
     left: 10px;
     gap: 5px;
-
-    &-title {
-      font-size: 18px;
-      font-weight: 700;
-      margin: 5px;
-    }
+    color: $color-background;
+    position: absolute;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 5px;
   }
 }

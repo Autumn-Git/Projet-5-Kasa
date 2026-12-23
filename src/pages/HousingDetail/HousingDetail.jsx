@@ -15,6 +15,8 @@ function HousingDetail() {
   if (!housing) {
     return <Navigate to="/error" replace />;
   }
+
+
   return (
     <main className="housing-detail">
       <section className="housing-detail-slider">
@@ -37,7 +39,8 @@ function HousingDetail() {
 
         <div className="housing-detail-right">
           <div className="section-host">
-            <Host host={housing.host} />
+            <Host 
+            host={housing.host} />
           </div>
 
           <div className="section-rating">
@@ -54,5 +57,6 @@ function HousingDetail() {
     </main>
   );
 }
+
 
 export default HousingDetail;

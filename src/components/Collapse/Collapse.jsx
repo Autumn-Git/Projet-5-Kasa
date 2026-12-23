@@ -4,15 +4,13 @@ import arrow from "../../assets/arrow.png";
 
 function Collapse({ title, content }) {
   const [isOpen, setIsOpen] = useState(false);
-  const handleClick = () => {
-    setIsOpen(!isOpen);
-  };
+
 
   return (
     <div className="collapse">
       <button
         className={isOpen ? "collapse-button active" : "collapse-button"}
-        onClick={handleClick}
+        onClick={() => isOpen ? setIsOpen(false) : setIsOpen(true)}
         aria-expanded={isOpen}
       >
         {title}
@@ -24,6 +22,7 @@ function Collapse({ title, content }) {
           alt="flèche pour montrer ou masquer le contenu"
         />
       </button>
+      
       <div className={isOpen ? "collapse-content show" : "collapse-content"}>
         {Array.isArray(content) ? (
           <ul>

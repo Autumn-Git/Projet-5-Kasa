@@ -3,7 +3,7 @@ import "./Banner.scss";
 function Banner({ title, image, shadow = true }) {
   return (
     <div className={shadow ? "banner banner--dark" : "banner banner--light"}>
-      <img className="banner-img" src={image} alt="" />
+      <img className="banner-img" src={image} alt={title} />
       {title && <h1 className="banner-title">{title}</h1>}
     </div>
   );

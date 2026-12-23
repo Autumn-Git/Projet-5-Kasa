@@ -24,7 +24,7 @@
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 50px 60px;
+  gap: 50px;
   padding: 56px 50px;
   background-color: $color-light-grey;
   border-radius: 25px;

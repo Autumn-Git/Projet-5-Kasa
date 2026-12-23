@@ -1,16 +1,12 @@
 import "./Header.scss";
 import logo from "../../assets/Logo/logo.png";
-import logoMobile from "../../assets/Logo/logoMobile.png";
 import { NavLink } from "react-router";
 
 function Header() {
   return (
     <header className="header">
       <div className="header-content">
-        <picture>
-          <source media="(max-width: 768px)" srcSet={logoMobile} />
-          <img src={logo} alt="Kasa Logo" className="header-logo" />
-        </picture>
+        <img src={logo} alt="Kasa Logo" className="header-logo" />
 
         <nav className="nav">
           <NavLink
@@ -21,6 +17,7 @@ function Header() {
           >
             ACCUEIL
           </NavLink>
+
           <NavLink
             to="/about"
             className={({ isActive }) =>
@@ -29,6 +26,7 @@ function Header() {
           >
             À PROPOS
           </NavLink>
+          
         </nav>
       </div>
     </header>

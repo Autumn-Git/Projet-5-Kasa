@@ -6,9 +6,7 @@ function Card({ id, title, cover }) {
     <Link to={`/housing/${id}`} className="cards-a">
       <article className="card">
         <img className="card-img" src={cover} alt={title} />
-        <div className="card-content">
-          <h2 className="card-content-title">{title}</h2>
-        </div>
+        <h2 className="card-content">{title}</h2>
       </article>
     </Link>
   );
