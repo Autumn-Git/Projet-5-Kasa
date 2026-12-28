@@ -5,14 +5,18 @@ import starRed from "../../assets/Rating/starRed.png";
 function Rating({ rating }) {
     const ratingNumber = parseInt(rating);
     const ratingList = [];
+    
 
     for (let i = 0; i < 5; i++) {
+
+        const positionRatingNumber = (i<ratingNumber)
+        
         ratingList.push(
             <div key={i}>
                 <span>
                     <img
-                        src={i < ratingNumber ? (starRed) : (starGrey)}
-                        alt={i < ratingNumber ? "Etoile rouge" : "Etoile grise"}
+                        src={positionRatingNumber ? (starRed) : (starGrey)}
+                        alt={positionRatingNumber ? "Etoile rouge" : "Etoile grise"}
                         className="rating-img"
                     />
                 </span>

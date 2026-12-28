@@ -33,16 +33,3 @@ function Collapse({ title, children }) {
 export default Collapse;
 
 
-
-    //   <div className={isOpen ? "collapse-content show" : "collapse-content"}>
-    //     {Array.isArray(content) ? (
-    //       <ul>
-    //         {content.map((equipment, id) => (
-    //           <li key={id}>{equipment}</li>
-    //         ))}
-    //       </ul>
-    //     ) : (
-    //       <p>{content}</p>
-    //     )}
-    //   </div>
-    // </div>
