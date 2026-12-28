@@ -2,7 +2,7 @@ import { useState } from "react";
 import "./Collapse.scss";
 import arrow from "../../assets/arrow.png";
 
-function Collapse({ title, content }) {
+function Collapse({ title, children }) {
   const [isOpen, setIsOpen] = useState(false);
 
 
@@ -24,18 +24,25 @@ function Collapse({ title, content }) {
       </button>
       
       <div className={isOpen ? "collapse-content show" : "collapse-content"}>
-        {Array.isArray(content) ? (
-          <ul>
-            {content.map((equipment, id) => (
-              <li key={id}>{equipment}</li>
-            ))}
-          </ul>
-        ) : (
-          <p>{content}</p>
-        )}
+        {children}
       </div>
     </div>
   );
 }
 
 export default Collapse;
+
+
+
+    //   <div className={isOpen ? "collapse-content show" : "collapse-content"}>
+    //     {Array.isArray(content) ? (
+    //       <ul>
+    //         {content.map((equipment, id) => (
+    //           <li key={id}>{equipment}</li>
+    //         ))}
+    //       </ul>
+    //     ) : (
+    //       <p>{content}</p>
+    //     )}
+    //   </div>
+    // </div>

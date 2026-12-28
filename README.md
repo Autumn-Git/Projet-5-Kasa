@@ -128,4 +128,4 @@ En l'absence de back-end, les logements proviennent du fichier `src/data/housing
 
 ## Auteur
 
-Projet réalisé par **Mayline** ([Autumn-Git](https://github.com/Autumn-Git)) dans le cadre de la formation Développeur Web d'OpenClassrooms.
+Projet réalisé par **Mayline Duchant** ([Autumn-Git](https://github.com/Autumn-Git)) dans le cadre de la formation Développeur Web d'OpenClassrooms.

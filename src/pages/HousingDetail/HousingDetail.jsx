@@ -6,6 +6,7 @@ import Rating from "../../components/Rating/Rating";
 import Host from "../../components/Host/Host";
 import housingList from "../../data/housingList.json";
 import { useParams, Navigate } from "react-router";
+import { Children } from "react";
 
 function HousingDetail() {
   const { id } = useParams();
@@ -50,10 +51,21 @@ function HousingDetail() {
       </div>
 
       <section className="housing-detail-collapses">
-        <Collapse title="Description" content={housing.description} />
+          <Collapse 
+          title="Description">
+            <p>{housing.description}</p>
+        </Collapse>
 
-        <Collapse title="Équipements" content={housing.equipments} />
+        <Collapse 
+        title="Équipements">
+           <ul>
+             {housing.equipments.map((equipment, id) => (
+               <li key={id}>{equipment}</li>
+             ))}
+           </ul>
+        </Collapse>
       </section>
+    
     </main>
   );
 }

@@ -14,8 +14,9 @@ function About() {
           <Collapse
             key={collapse.title}
             title={collapse.title}
-            content={collapse.content}
-          />
+          >
+            <p>{collapse.content}</p>
+          </Collapse>
         ))}
       </section>
     </div>
