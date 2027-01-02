@@ -26,9 +26,9 @@
     background-color: rgba(0, 0, 0, 0.6);
   }
 
-  &--light::before {
-    background-color: rgba(0, 0, 0, 0.2);
-  }
+  &--light {
+  box-shadow: none;
+}
 
   &-img {
     position: absolute;

@@ -21,9 +21,10 @@ function HousingDetail() {
   return (
     <main className="housing-detail">
       <section className="housing-detail-slider">
-        <Slideshow key={housing.id} pictures={housing.pictures} />
+        <Slideshow key={housing.id} pictures={housing.pictures} title={housing.title}/>
       </section>
 
+      <div className="housing-detail-gap">
       <div className="housing-detail-info">
         <div className="housing-detail-left">
           <section className="housing-detail-header">
@@ -65,6 +66,7 @@ function HousingDetail() {
            </ul>
         </Collapse>
       </section>
+      </div>
     
     </main>
   );

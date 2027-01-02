@@ -48,18 +48,16 @@ function Slideshow({ title, pictures }) {
                         onClick={previousPicture}
                         className="slider-button-previous"
                         aria-label="précédent"
-                        alt="flèche précédente"
                     >
-                        <img src={arrowRight} />
+                        <img src={arrowLeft} alt=""/>
                     </button>
 
                     <button
                         onClick={nextPicture}
                         className="slider-button-next"
                         aria-label="suivant"
-                        alt="flèche suivante"
                     >
-                        <img src={arrowLeft} />
+                        <img src={arrowRight} alt=""/>
                     </button>
                 </div>
             </div>
