@@ -9,7 +9,7 @@
   align-items: center;
 
   @include mobile {
-    padding: 19px;
+    padding: 0 19px 19px 19px;
     gap: 19px;
   }
 

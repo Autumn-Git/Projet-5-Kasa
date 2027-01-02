@@ -60,7 +60,7 @@ function HousingDetail() {
         title="Équipements">
            <ul>
              {housing.equipments.map((equipment) => (
-               <li key={equipment.id}>{equipment}</li>
+               <li key={equipment}>{equipment}</li>
              ))}
            </ul>
         </Collapse>

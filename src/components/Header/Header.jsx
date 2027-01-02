@@ -15,7 +15,7 @@ function Header() {
               isActive ? "nav-link active" : "nav-link"
             }
           >
-            ACCUEIL
+            Accueil
           </NavLink>
 
           <NavLink
@@ -24,7 +24,7 @@ function Header() {
               isActive ? "nav-link active" : "nav-link"
             }
           >
-            À PROPOS
+            À propos
           </NavLink>
           
         </nav>

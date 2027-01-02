@@ -3,7 +3,7 @@ import { Link } from "react-router";
 
 function Error404() {
   return (
-    <div className="error">
+    <main className="error">
       <h1 className="error-title">404</h1>
       <p className="error-message">
         Oups ! La page que vous demandez n'existe pas.
@@ -11,7 +11,7 @@ function Error404() {
       <Link to={`/`} className="error-link">
         Retourner sur la page d'accueil
       </Link>
-    </div>
+    </main>
   );
 }
 

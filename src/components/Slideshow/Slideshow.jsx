@@ -48,6 +48,7 @@ function Slideshow({ title, pictures }) {
                         onClick={previousPicture}
                         className="slider-button-previous"
                         aria-label="précédent"
+                        alt="flèche précédente"
                     >
                         <img src={arrowRight} />
                     </button>
@@ -56,6 +57,7 @@ function Slideshow({ title, pictures }) {
                         onClick={nextPicture}
                         className="slider-button-next"
                         aria-label="suivant"
+                        alt="flèche suivante"
                     >
                         <img src={arrowLeft} />
                     </button>

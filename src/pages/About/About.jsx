@@ -6,7 +6,7 @@ import "./About.scss";
 
 function About() {
   return (
-    <div className="about">
+    <main className="about">
       <Banner image={paysageMontagne} shadow={false} />
 
       <section className="about-collapse">
@@ -19,7 +19,7 @@ function About() {
           </Collapse>
         ))}
       </section>
-    </div>
+    </main>
   );
 }
 
